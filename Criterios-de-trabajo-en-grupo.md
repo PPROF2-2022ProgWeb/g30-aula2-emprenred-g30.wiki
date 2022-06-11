@@ -9,5 +9,5 @@
 
 Rituales Scrum que utilizaremos:
  - Planning : Realizaremos juntada virtual (meet) para definir las tareas de nuevo Sprint y realizaremos el calculo de tiempo que llevara cada issue.
- - Daily : Se realizara de manera virtual a traves de whatsapp, donde comnetaremos que hicimos, que vamos a hacer y si estamos con bloqueados con alguna tarea.
+ - Daily : Se realizara de manera virtual a traves de whatsapp, donde comnetaremos que hicimos, que vamos a hacer y si estamos con bloqueados con alguna tarea. Se realizara cada dia de por medio.
  - Retro : Lo realizaremos de manera virtual (meet) donde expondremos que dinamica funciono para el trabajo en equipo, cuales no funcionaron y si hay q mejorar y que se puede agregar a nivel de equipo.   
