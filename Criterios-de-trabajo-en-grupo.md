@@ -5,7 +5,7 @@
  - Se debe general pull request asignar a todo el equipo y con una aprobacion se puede mergear a la rama principal.
  - Resolucion de conflictos se debe hacer de manera local. 
 
-Sprint 0 => desde 11/6/2022 al 27/06/2022
+# Sprint 0 => desde 11/6/2022 al 27/06/2022
 
 Rituales Scrum que utilizaremos:
  - Planning : Realizaremos juntada virtual (meet) para definir las tareas de nuevo Sprint y realizaremos el calculo de tiempo que llevara cada issue.
